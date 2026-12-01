@@ -1,5 +1,8 @@
 {
   "name": "mi-plugin",
   "description": "Plugin de prueba",
-  "version": "1.0.0"
+  "version": "1.0.0",
+  "author": {
+    "name": "Alejandro Cárabe"
+  }
 }

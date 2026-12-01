@@ -1,7 +1,8 @@
 {
   "name": "mi-marketplace",
+  "description": "Marketplace de prueba para clase",
   "owner": {
-    "name": "Always In Dev"
+    "name": "Alejandro Cárabe"
   },
   "plugins": [
     {
